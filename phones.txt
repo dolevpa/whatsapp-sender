@@ -1,0 +1,21 @@
+<!-- Phone Numbers Format and Order Guide -->
+<!-- 
+This file contains phone numbers for the WhatsApp sender application.
+Format requirements:
+- Each phone number should be on a separate line
+- Use international format with country code (e.g., +1234567890)
+- No spaces, dashes, or special characters except the + prefix
+- One number per line, no additional text or comments on the same line
+
+Order/Organization:
+- Numbers can be listed in any order
+- Consider grouping by country code or contact type for better organization
+- Ensure no duplicate numbers to avoid sending multiple messages to the same recipient
+
+Example format:
++1234567890
++9876543210
++1122334455
+
+Note: Replace this entire comment section with your actual phone numbers following the format above.
+-->

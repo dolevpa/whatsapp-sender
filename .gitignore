@@ -1,0 +1,5 @@
+node_modules/
+failed_numbers*.txt
+phones_completed.txt
+*.log
+.DS_Store
